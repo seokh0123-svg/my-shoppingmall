@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "workspaces": [
+    "nextjs-supabase-boilerplate-main"
+  ],
+  "scripts": {
+    "dev": "pnpm -C nextjs-supabase-boilerplate-main dev",
+    "build": "pnpm -C nextjs-supabase-boilerplate-main build",
+    "start": "pnpm -C nextjs-supabase-boilerplate-main start",
+    "lint": "pnpm -C nextjs-supabase-boilerplate-main lint"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^6.34.1"
+  }
+}
